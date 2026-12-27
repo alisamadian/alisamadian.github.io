@@ -777,6 +777,31 @@ a {
     display: none;
 }
 
+.project-card-featured {
+    grid-column: 1 / -1;
+    padding: clamp(1.4rem, 2.5vw, 1.75rem);
+    border-color: var(--accent-border);
+}
+
+.project-card-featured .card-title {
+    font-size: clamp(1.2rem, 2vw, 1.38rem);
+}
+
+.project-highlights {
+    margin-top: 0.9rem;
+    gap: 0.5rem;
+}
+
+.project-highlights li {
+    font-size: 0.91rem;
+    line-height: 1.6;
+}
+
+.project-highlights strong {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
 .project-header {
     display: flex;
     align-items: flex-start;

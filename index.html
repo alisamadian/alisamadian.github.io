@@ -472,6 +472,53 @@
                 </div>
 
                 <div class="projects-grid">
+                    <article class="card project-card project-card-featured" data-categories="ai fullstack">
+                        <div>
+                            <div class="project-header">
+                                <span class="card-label">Featured · AI Search &amp; Data Pipeline · Sole Developer</span>
+                                <a class="project-link" href="https://positionyab.ir/" target="_blank" rel="noopener noreferrer">
+                                    positionyab.ir
+                                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                                        <path d="M5.5 10.5 11 5m0 0H6.5M11 5v4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <h3 class="card-title">Positionyab — AI-Powered Academic Position Discovery</h3>
+                            <p class="card-note">
+                                Live production platform connecting prospective MSc, PhD, and Postdoc applicants with
+                                global research openings through automated ingestion, semantic CV matching, and
+                                multi-layer deduplication (Persian-language interface).
+                            </p>
+                            <ul class="bullet-list project-highlights">
+                                <li>
+                                    <strong>Data Pipeline &amp; LLM Validation:</strong> Concurrent multi-protocol crawler
+                                    (HTML, Sitemap, RSS, API, Playwright) monitoring 1,150+ university portals and
+                                    aggregators across 35 countries (18,500+ active listings, updated twice weekly),
+                                    combining rule-based extraction with batched LLM validation and 20-field discipline classification.
+                                </li>
+                                <li>
+                                    <strong>Semantic Matching &amp; Ranking:</strong> Local quantized ONNX multilingual
+                                    embeddings (MiniLM-L12-v2, 384-dim, PostgreSQL) with vectorized NumPy late fusion of
+                                    CV-chunk and keyword embeddings, behavioral feedback adjustments, and calibrated similarity scoring.
+                                </li>
+                                <li>
+                                    <strong>4-Layer Deduplication &amp; Deployment:</strong> Hybrid deduplication combining
+                                    canonical URL matching, normalized title/institution matching, and cosine-similarity
+                                    clustering with automated metadata merging; deployed end-to-end via Docker and Nginx.
+                                </li>
+                            </ul>
+                        </div>
+                        <ul class="tech-stack" aria-label="Technologies used">
+                            <li class="tech-pill">LLM Validation</li>
+                            <li class="tech-pill">ONNX Embeddings</li>
+                            <li class="tech-pill">Playwright</li>
+                            <li class="tech-pill">PostgreSQL</li>
+                            <li class="tech-pill">NumPy</li>
+                            <li class="tech-pill">Docker</li>
+                            <li class="tech-pill">Nginx</li>
+                        </ul>
+                    </article>
+
                     <article class="card project-card" data-categories="ai">
                         <div>
                             <div class="project-header">
