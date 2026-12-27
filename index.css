@@ -620,6 +620,109 @@ a {
     font-size: 0.88rem;
 }
 
+/* Publications Section */
+.publications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.publication-card {
+    padding: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+
+.publication-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.55rem;
+}
+
+.publication-header .card-label {
+    margin-bottom: 0;
+}
+
+.publication-title {
+    font-family: var(--font-serif);
+    font-size: clamp(1.18rem, 2vw, 1.38rem);
+    font-weight: 500;
+    line-height: 1.34;
+    color: var(--text-primary);
+    margin-bottom: 0.55rem;
+}
+
+.publication-authors {
+    font-size: 0.94rem;
+    color: var(--text-primary);
+    margin-bottom: 0.35rem;
+}
+
+.publication-venue {
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.15rem;
+}
+
+.publication-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+.publication-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.pub-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.48rem 0.92rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.86rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none;
+    color: var(--text-primary);
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-strong);
+    transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+}
+
+.pub-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background-color: var(--accent-tint);
+}
+
+.pub-btn-primary {
+    color: var(--accent);
+    background-color: var(--accent-tint);
+    border-color: var(--accent-border);
+}
+
+.pub-btn-primary:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-contrast);
+}
+
+.publication-meta {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    color: var(--text-muted);
+}
+
 /* Projects Section & Filter Pills */
 .filter-group {
     display: inline-flex;
@@ -1119,7 +1222,13 @@ a {
     }
 
     .hero-actions .btn,
-    .contact-bar-actions .btn {
+    .contact-bar-actions .btn,
+    .publication-actions .pub-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .publication-actions {
         width: 100%;
     }
 
@@ -1163,6 +1272,7 @@ a {
     .copy-btn,
     .copy-feedback,
     .filter-group,
+    .publication-actions,
     .contact-bar-actions,
     .site-footer,
     .abstract-toggle {
